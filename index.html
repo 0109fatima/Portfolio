@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background-color: rgb(107, 4, 38);
+        color: white;
+      }
+      main hr {
+        border: 0;
+        background-color: rgb(202, 113, 150);
+        height: 1.2px;
+        margin: 40px 84px;
+      }
+      nav {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        height: 80px;
+        background-color: rgb(85, 4, 31);
+      }
+      nav ul {
+        display: flex;
+        justify-content: center;
+      }
+      nav ul li {
+        list-style: none;
+        margin: 0 23px;
+      }
+      nav ul li a {
+        text-decoration: none;
+        color: white;
+      }
+      nav ul li a:hover {
+        color: rgb(202, 113, 150);
+        font-size: 1.17rem;
+      }
+      .left {
+        font-size: 1.5rem;
+      }
+      .firstSection {
+        display: flex;
+        justify-content: space-around;
+        margin: 60px 0;
+        align-items: center;
+      }
+      .firstSection > div {
+        width: 30%;
+      }
+      .leftSection {
+        font-size: 3rem;
+      }
+      .leftSection .buttons{
+        padding: 30px 0;
+      }
+      .leftSection .btn{
+        padding: 12px;
+        background: rgb(85, 4, 31);
+        color: white;
+        border: 2px solid white;
+        border-radius: 6px;
+        font-size: 20px;
+        cursor: pointer;
+      }
+      .rightSection img {
+        width: 80%;
+      }
+      .purple {
+        color: rgb(248, 106, 165);
+      }
+      .textGray {
+        color: darkgray;
+      }
+      #element {
+        color: rgb(238, 134, 178);
+      }
+      .fourthSection {
+        max-width: 80vw;
+        margin: auto;
+        height: 70vh;
+      }
+      .fourthSection h1 {
+        font-size: 2rem;
+      }
+      .fourthSection .box {
+        background: white;
+        width: 80vw;
+        height: 2px;
+        margin: 56px 0;
+        display: flex;
+      }
+      .fourthSection .vertical {
+        background: white;
+        width: 1px;
+        height: 93px;
+        margin: 0 100px;
+      }
+      .image-top {
+        width: 35px;
+        position: relative;
+        top: -37px;
+        left: 2px;
+      }
+      .vertical-title {
+        position: relative;
+        font-size: 18px;
+        top: 54px;
+        left: -6px;
+        width: 150px;
+      }
+
+      .vertical-desc {
+        color: gray;
+        font-size: 12px;
+        position: relative;
+        top: 60px;
+        left: -6px;
+        width: 150px;
+      }
+      
+      .fifthSection {
+        max-width: 80vw;
+        margin: auto;
+        height: 70vh;
+      }
+      .fifthSection h1 {
+        font-size: 2rem;
+      }
+      .fifthSection .box {
+        background: white;
+        width: 77vw;
+        height: 2px;
+        margin: 56px 0;
+        display: flex;
+      }
+      .fifthSection .vertical {
+        background: white;
+        width: 1px;
+        height: 93px;
+        margin: 0 140px;
+      }
+      
+      .secondSection {
+        max-width: 80vw;
+        margin: auto;
+        height: 70vh;
+      }
+      .secondSection > div {
+        width: 50%;
+      }
+      .secondSection h1 {
+        font-size: 2rem;
+      }
+      .secondSection h4 {
+        font-size: 20px;
+        margin-left: 380px;
+      }
+      .secondSection .box2 {
+        background: white;
+        width: 76vw;
+        height: 1px;
+        margin: 56px 0;
+        display: flex;
+      }
+      .left2ndSection {
+        font-size: 14px;
+        width: 40%;
+        margin-top:30px;
+        margin-right: 60px;
+      }
+      .right2ndSection img {
+        width: 30%;
+        margin-top:30px;
+        margin-left: 380px;
+        border-radius: 100px;
+      }
+      .thirdSection {
+        max-width: 80vw;
+        margin: auto;
+        height: 70vh;
+      }
+      .thirdSection h1 {
+        font-size: 2rem;
+      }
+      .thirdSection .box {
+        background: white;
+        width: 72vw;
+        height: 2px;
+        margin: 56px 0;
+        display: flex;
+      }
+      .thirdSection .vertical {
+        background: white;
+        width: 1px;
+        height: 93px;
+        margin: 0 140px;
+      }
+      footer {
+        background-color: rgb(109, 10, 43);
+      }
+      .footer {
+        display: flex;
+        padding: 23px 122px;
+        justify-content: space-evenly;
+      }
+      .footer ul{
+        list-style: none;
+      }
+      .footer >div{
+        width: 223px;
+      }
+      footer .footer-rights{
+        color: gray;
+        text-align: center;
+        padding: 12px 0;
+      }
+
+      /* For tablets and smaller devices */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+  }
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  nav ul li {
+    margin: 13px 0;
+  }
+
+  .firstSection,
+  .secondSection .box2 {
+    flex-direction: column;
+    align-items: center;
+  }
+  .firstSection > div,
+  .secondSection > div {
+    width: 90% !important;
+    margin: 10px 0 !important;
+  }
+  .leftSection {
+    font-size: 2rem;
+  }
+  .rightSection img,img {
+  max-width: 100%;
+  height: auto;
+}
+
+  .right2ndSection img {
+    width: 70%;
+    margin: 0 auto;
+    display: block;
+  }
+  .thirdSection,
+  .fourthSection,
+  .fifthSection {
+    height: auto;
+    min-height: 50vh;
+  }
+  .vertical {
+    margin: 0 30px !important;
+  }
+}
+
+/* For phones and extra-small screens */
+@media (max-width: 480px) {
+  nav ul li {
+    font-size: 1rem;
+    margin: 7px 0;
+  }
+  .left,
+  .leftSection {
+    font-size: 1.2rem;
+  }
+  .thirdSection h1,
+  .fourthSection h1,
+  .fifthSection h1,
+  .secondSection h1 {
+    font-size: 1.2rem;
+  }
+  .vertical-title,
+  .vertical-desc {
+    left: 0;
+    width: 100px;
+    font-size: 0.9em;
+    top: 30px;
+  }
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 12px;
+  }
+}
+
+
+
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="left">Fatima's Portfolio</div>
+        <div class="right">
+          <ul>
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#Education">Education</a></li>
+            <li><a href="#Experience">Experience</a></li>
+            <li><a href="#Contact">Contact Me</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="Home" class="firstSection">
+        <div class="leftSection">
+          Hi,I am <span class="purple">Fatima</span>
+          <div>I am an AI Undergraduate.</div>
+          <div>I am passionate about both</div>
+          <span id="element"></span>
+          <div class="buttons">
+            <button class="btn"><a href="https://github.com/Fatima-Eman-hub" target="_blank">Download Resume</a></button>
+            <button class="btn"><a href="https://github.com/Fatima-Eman-hub?tab=repositories" target="_blank">Visit Github</a></button>
+          </div>
+        </div>
+        <div class="rightSection">
+          <img src="profilePic.jpg" alt="ProfilePicture" />
+        </div>
+      </section>
+      <hr />
+
+      <section id="About" class="secondSection">
+        <span class="textGray">Who am I?</span>
+        <h1>About Me</h1>
+        <div class="box2">
+
+          <div class="left2ndSection">
+             With a passion for creativity and a newfound enthusiasm for technology,
+             I blend artistic pursuits with my academic journey in Artificial Intelligence.
+             My interests include art and crafts, sketching, calligraphy, and, more recently,
+             coding—activities I enjoy during my free time and semester breaks. Initially, 
+             I chose Artificial Intelligence as my field of study because it was a trending career path.
+             However, as I progressed in my university journey, I discovered a genuine enthusiasm for coding and computing,
+             despite having little prior experience with computers before attending university. 
+             I strive to be a leader in my domain, make my parents proud, and provide for my family so 
+             we can attain the opportunities and comforts we currently aspire to.
+             My primary goal is to excel in my chosen field, contributing to the success of the organization 
+             I work for and, eventually, establishing my own venture.
+          </div>
+          <div class="right2ndSection">
+            <img src="aboutme.jpg" alt="AboutPicture" />
+            <h4>Fatima Eman-19-Virgo</h4>
+          </div>
+
+        </div>
+      </section>
+      <hr />
+
+      <section id="Education" class="thirdSection">
+        <span class="textGray">My educational background</span>
+        <h1>Education</h1>
+        <div class="box">
+          <div class="vertical">
+            <img class="image-top" src="edu.jpg" alt="Edu-pic" />
+            <div class="vertical-title">Matriculation</div>
+            <div class="vertical-desc">
+              <ul>
+                <li>Board: Rawalpindi</li>
+                <li>School: Govt.APS.Memorial High School ,PAF Base,Nurkhan</li>
+                <li>Major: Biology, Chemistry,Physics</li>
+                <li>Percentage:89.99%</li>
+              </ul>
+            </div>
+          </div>
+          <div class="vertical">
+            <img class="image-top" src="edu.jpg" alt="Edu-pic" />
+            <div class="vertical-title">Intermediate</div>
+            <div class="vertical-desc">
+              <ul>
+                <li>Board: Federal</li>
+                <li>College: Army Public Schools & Colleges ,Chaklala Cantt, GracyLines</li>
+                <li>Major: Pre-Engineering(Maths, Chemistry,Physics)</li>
+                <li>Percentage:87.09%</li>
+              </ul>
+            </div>
+          </div>
+          <div class="vertical">
+            <img class="image-top" src="edu.jpg" alt="Edu-pic" />
+            <div class="vertical-title">Bachelors</div>
+            <div class="vertical-desc">
+              <ul>
+                <li>Major: Bachelors in Artificial Intelligence</li>
+                <li>School: Air University,Islamabad.</li>
+                <li>Year of Study: 2nd(3rd Semester)</li>
+                <li>SGPA-1: 3.29 ,SGPA-2: 3.57 </li>
+                <li>CGPA: 3.43</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <hr />
+
+      <section id="Experience" class="fourthSection">
+        <span class="textGray">What I have done so far</span>
+        <h1>Work Experience</h1>
+        <div class="box">
+          <div class="vertical">
+            <img class="image-top" src="WorkExp.jpg" alt="W-E-pic" />
+            <div class="vertical-title">1st Semester Project(AICT)</div>
+            <div class="vertical-desc">
+              build a website "Biometric verification Attendance System" as a
+              semester project. This was a group project as group of three. We
+              use pure HTML/CSS and a little bit of JS. This was not a very
+              excellent but not bad as well.
+            </div>
+          </div>
+          <div class="vertical">
+            <img class="image-top" src="WorkExp.jpg" alt="W-E-pic" />
+            <div class="vertical-title">1st Semester Project(PF)</div>
+            <div class="vertical-desc">
+              build a website "Biometric verification Attendance System" as a
+              semester project. This was a group project as group of three. We
+              use pure HTML/CSS and a little bit of JS. This was not a very
+              excellent but not bad as well.
+            </div>
+          </div>
+          <div class="vertical">
+            <img class="image-top" src="WorkExp.jpg" alt="W-E-pic" />
+            <div class="vertical-title">2nd Semester Project(DB)</div>
+            <div class="vertical-desc">
+              build a website "Biometric verification Attendance System" as a
+              semester project. This was a group project as group of three. We
+              use pure HTML/CSS and a little bit of JS. This was not a very
+              excellent but not bad as well.
+            </div>
+          </div>
+          <div class="vertical">
+            <img class="image-top" src="WorkExp.jpg" alt="W-E-pic" />
+            <div class="vertical-title">2nd Semester Project(OOP)</div>
+            <div class="vertical-desc">
+              build a website "Biometric verification Attendance System" as a
+              semester project. This was a group project as group of three. We
+              use pure HTML/CSS and a little bit of JS. This was not a very
+              excellent but not bad as well.
+            </div>
+          </div>
+          <div class="vertical">
+            <img class="image-top" src="WorkExp.jpg" alt="W-E-pic" />
+            <div class="vertical-title">2nd Semester Project(DLD)</div>
+            <div class="vertical-desc">
+              build a website "Biometric verification Attendance System" as a
+              semester project. This was a group project as group of three. We
+              use pure HTML/CSS and a little bit of JS. This was not a very
+              excellent but not bad as well.
+            </div>
+          </div>
+        </div>
+      </section>
+      <hr />
+
+      <section id="Contact" class="fifthSection">
+        <span class="textGray">Ways to access me</span>
+        <h1>Contact Me</h1>
+        <div class="box">
+          <div class="vertical">
+            <img class="image-top" src="gmailLogo.JPG" alt="Edu-pic" />
+            <div class="vertical-title">Personal Gmail</div>
+            <div class="vertical-desc">
+              <ul>
+                <li><a href="fatimaeman1724@gmail.com" target="_blank">fatimaeman1724@gmail.com</a></li>
+                <li><a href="fatimaimaan318@gmail.com" target="_blank">fatimaimaan318@gmail.com</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="vertical">
+            <img class="image-top" src="gmailLogo.JPG" alt="Edu-pic" />
+            <div class="vertical-title">University Gmail</div>
+            <div class="vertical-desc">
+              <ul>
+                <li><a href="241429@students.au.edu.pk" target="_blank">241429@students.au.edu.pk</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="vertical">
+            <img class="image-top" src="instaLogo.jpg" alt="Edu-pic" />
+            <div class="vertical-title">Instagram</div>
+            <div class="vertical-desc">
+              <ul>
+                <li><a href="https://www.instagram.com/fatima01_eman?igsh=MTR6b3IyamdpbXVnNg==" target="_blank">Instagram</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="vertical">
+            <img class="image-top" src="linkedinLogo.JPG" alt="Edu-pic" />
+            <div class="vertical-title">Linkedin</div>
+            <div class="vertical-desc">
+              <ul>
+                <li><a href="https://www.instagram.com/fatima01_eman?igsh=MTR6b3IyamdpbXVnNg==" target="_blank">Linkedin</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="footer">
+        <div class="f-first">
+          <h3>Fatima's Portfolio Website</h3>
+        </div>
+        <div class="f-second">
+          <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Education</li>
+            <li>Experience</li>
+            <li>Contact Info</li>
+          </ul>
+        </div>
+        <div class="f-third">
+          <ul>
+            <li>Terms</li>
+            <li>Privacy</li>
+            <li>Security</li>
+            <li>Status</li>
+            <li>Contact</li>
+          </ul>
+        </div>
+        <div class="f-fourth">
+          <ul>
+            <li>Docs</li>
+            <li>Manage Cookies</li>
+            <li>Do not share personal info</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-rights">
+        Copyright &#169.fatima'sportfolio.com | All rights reserved
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+      var typed = new Typed("#element", {
+        strings: ["Creativity", "and Technology."],
+        typeSpeed: 45,
+      });
+    </script>
+  </body>
+</html>
